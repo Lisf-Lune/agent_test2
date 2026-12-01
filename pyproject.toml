@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prodkit"
+version = "0.3.1"
+description = "商品数据导出工具：把商品 CSV / JSON 转成 Markdown 报告"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+include = ["prodkit*"]

@@ -1,0 +1,46 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+report.md
+.env
+
+# 密钥及敏感配置
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+
+# 模型权重
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# 日志及测试输出
+*.log
+logs/
+outputs/
+
+# Mac 系统文件
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
